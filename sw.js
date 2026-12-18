@@ -1,8 +1,8 @@
 /* Service worker do Abstergo Finance (gerado no build a partir de frontend/sw/sw.js).
  * Guarda o app para abrir sem conexão com o PC. Nunca guarda respostas da API:
  * os últimos números ficam no aparelho pela própria tela (lib/cache.ts). */
-const VERSAO = 'noxfin-0ded8388fec0';
-const ARQUIVOS = ["./","./assets/aparelho-CEAzgQcS.js","./assets/index-C94hD_rY.js","./assets/index-DdRaWTcI.css","./assets/sql-wasm-browser-Bu87Kycj.wasm","./icones/apple-touch-icon.png","./icones/favicon.png","./icones/icone-192.png","./icones/icone-512.png","./icones/marca.png","./manifest.webmanifest"];
+const VERSAO = 'noxfin-9913de055eaf';
+const ARQUIVOS = ["./","./assets/aparelho-DsugQlnN.js","./assets/index-Bt9FxfjQ.js","./assets/index-DdRaWTcI.css","./assets/sql-wasm-browser-Bu87Kycj.wasm","./icones/apple-touch-icon.png","./icones/favicon.png","./icones/icone-192.png","./icones/icone-512.png","./icones/marca.png","./manifest.webmanifest"];
 const NO_APARELHO = true; // versão do iPhone, sem servidor
 
 self.addEventListener('install', (evento) => {
