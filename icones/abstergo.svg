@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <!-- Abstergo Finance (desenho original): anel octogonal cromado com um "A" em prisma de duas faces
+       e uma fenda horizontal no lugar da travessa. -->
+  <defs>
+    <radialGradient id="fundo" cx="50%" cy="30%" r="85%">
+      <stop offset="0" stop-color="#23262d"/>
+      <stop offset=".6" stop-color="#0b0c0f"/>
+      <stop offset="1" stop-color="#030304"/>
+    </radialGradient>
+    <linearGradient id="anel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".35" stop-color="#a7abb4"/>
+      <stop offset=".6" stop-color="#eef0f3"/>
+      <stop offset="1" stop-color="#6d717a"/>
+    </linearGradient>
+    <linearGradient id="faceClara" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".55" stop-color="#e3e5e9"/>
+      <stop offset="1" stop-color="#b9bcc4"/>
+    </linearGradient>
+    <linearGradient id="faceEscura" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c9ccd3"/>
+      <stop offset=".5" stop-color="#7c808a"/>
+      <stop offset="1" stop-color="#4a4d55"/>
+    </linearGradient>
+    <linearGradient id="borda" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".5"/>
+      <stop offset=".4" stop-color="#ffffff" stop-opacity=".05"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity=".2"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="232" fill="url(#fundo)"/>
+  <rect x="6" y="6" width="1012" height="1012" rx="226" fill="none" stroke="url(#borda)" stroke-width="8"/>
+  <!-- anel octogonal -->
+  <polygon points="402,168 622,168 778,324 778,700 622,856 402,856 246,700 246,324"
+           fill="none" stroke="url(#anel)" stroke-width="22" stroke-linejoin="miter"/>
+  <!-- "A" em prisma: face esquerda clara, face direita escura, fenda no meio -->
+  <polygon points="512,262 512,560 470,560 438,640 392,754 330,754" fill="url(#faceClara)"/>
+  <polygon points="512,262 694,754 632,754 586,640 554,560 512,560" fill="url(#faceEscura)"/>
+  <polygon points="412,618 612,618 626,654 398,654" fill="#0b0c0f"/>
+</svg>

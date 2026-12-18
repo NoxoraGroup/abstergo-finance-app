@@ -1,0 +1,17 @@
+{
+  "name": "Abstergo Finance",
+  "short_name": "Abstergo",
+  "description": "Controle financeiro pessoal. Powered by NOXORA.",
+  "lang": "pt-BR",
+  "start_url": "./?app=1",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "icons": [
+    { "src": "icones/icone-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icones/icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icones/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}
